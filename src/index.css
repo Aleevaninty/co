@@ -1,0 +1,35 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink:        #0c0c0e;
+  --ink-2:      #111115;
+  --ink-3:      #18181f;
+  --ink-4:      #1f1f28;
+  --ink-5:      #27272f;
+  --gold:       #c9a84c;
+  --gold-light: #e8c97a;
+  --gold-dim:   rgba(201,168,76,0.12);
+  --gold-glow:  rgba(201,168,76,0.25);
+  --text-1:     #f0ece4;
+  --text-2:     #9e9a90;
+  --text-3:     #5c5852;
+  --border:     rgba(201,168,76,0.15);
+  --border-2:   rgba(201,168,76,0.08);
+  --radius:     14px;
+  --radius-sm:  8px;
+}
+
+html, body, #root { height: 100%; width: 100%; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--ink);
+  color: var(--text-1);
+  overflow: hidden;
+}
+
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--ink-5); border-radius: 4px; }
+
+::selection { background: var(--gold-dim); color: var(--gold-light); }

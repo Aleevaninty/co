@@ -1,0 +1,79 @@
+.wrap {
+  padding: 12px 32px 18px;
+  background: var(--ink);
+  border-top: 1px solid var(--border-2);
+}
+
+.bar {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  background: var(--ink-3);
+  border: 1px solid var(--border-2);
+  border-radius: var(--radius);
+  padding: 10px 10px 10px 18px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bar:focus-within {
+  border-color: rgba(201,168,76,0.35);
+  box-shadow: 0 0 0 3px rgba(201,168,76,0.06);
+}
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-1);
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 300;
+  line-height: 1.6;
+  resize: none;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.input::placeholder { color: var(--text-3); }
+.input:disabled { opacity: 0.5; }
+
+.send {
+  width: 34px; height: 34px;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.sendOn {
+  background: var(--gold);
+  color: var(--ink);
+}
+.sendOn:hover {
+  background: var(--gold-light);
+  transform: scale(1.06);
+}
+
+.sendOff {
+  background: var(--ink-5);
+  color: var(--text-3);
+  cursor: not-allowed;
+}
+
+.spin { animation: spin 1s linear infinite; }
+
+.hint {
+  font-size: 0.66rem;
+  color: var(--text-3);
+  text-align: center;
+  margin-top: 9px;
+  letter-spacing: 0.04em;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
